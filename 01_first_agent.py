@@ -6,8 +6,7 @@ An agent is a loop:
     2. If Claude asks for a tool, run it and send back the result.
     3. Repeat until Claude has what it needs and writes an answer.
 
-Run it with:   python 01_first_agent.py
-Or ask your own question:   python 01_first_agent.py "How long until May 1?"
+To run it, follow "Run the agent" in README.md.
 """
 
 import os

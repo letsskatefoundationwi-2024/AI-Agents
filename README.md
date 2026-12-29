@@ -104,10 +104,18 @@ Windows:
 .venv\Scripts\python 01_first_agent.py
 ```
 
-To ask your own question, add it in quotes at the end:
+To ask your own question, add it in quotes at the end.
+
+Mac or Linux:
 
 ```bash
 .venv/bin/python 01_first_agent.py "How many days until May 1?"
+```
+
+Windows:
+
+```powershell
+.venv\Scripts\python 01_first_agent.py "How many days until May 1?"
 ```
 
 **What it costs:** each run uses a small amount of credit. The example uses Claude Opus 5.6, priced at $4 per million tokens (pieces of words) sent and $20 per million received as of December 2026. A short run like this one should cost a few cents at most. See [current prices](https://platform.claude.com/docs/en/about-claude/pricing).
