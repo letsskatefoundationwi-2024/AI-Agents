@@ -65,7 +65,7 @@ def run_tool(request):
         if request.name != "days_until":
             raise ValueError(f"there is no tool called {request.name}")
         result, failed = days_until(**request.input), False
-    except (TypeError, ValueError) as error:
+    except (TypeError, ValueError, OverflowError) as error:
         # Tell Claude what went wrong instead of crashing. It can often fix it.
         result, failed = f"Error: {error}", True
     print(f"  The tool answered: {result}")

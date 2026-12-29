@@ -33,7 +33,7 @@ Claude: Halloween is sooner. It is 244 days away, and New Year's Day is 306 days
 
 ## Set up your computer
 
-You only do steps 1 to 3 once. You will type commands into a terminal: open **Terminal** on a Mac, or **PowerShell** on Windows.
+You only install things once. You will type commands into a terminal: open **Terminal** on a Mac, or **PowerShell** on Windows.
 
 ### 1. Install Python
 
@@ -86,7 +86,7 @@ Windows:
 $env:ANTHROPIC_API_KEY = "your-key-here"
 ```
 
-The terminal forgets the key when you close it, so repeat this last part each time you open a new one.
+**Each time you open a new terminal,** do two things before you run the agent: go to the project folder again (the `cd` part of step 2), and give it the key again (the last part of step 4). The terminal forgets both when you close it.
 
 > **Keep your key secret.** This project is public, so anything saved in it can be read by anyone. Never put a key, or anyone's personal details, in these files. If a key gets out, delete it on the API keys page and make a new one.
 
@@ -120,7 +120,7 @@ To ask your own question, add it in quotes at the end:
 | `The API key was not accepted` | Copy the whole key again, or create a new one. |
 | `credit balance is too low` | Add credit on the Billing page. |
 | `No module named 'anthropic'` | Repeat step 3, and start the agent with the full command above. |
-| `can't open file` | The terminal is in the wrong folder. Repeat the `cd` part of step 2. |
+| `No such file or directory`, `is not recognized`, `could not be loaded` or `can't open file` | The terminal is probably in the wrong folder. Repeat the `cd` part of step 2. If that doesn't help, repeat step 3. |
 
 ## Things to try
 
